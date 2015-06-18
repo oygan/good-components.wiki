@@ -1,4 +1,6 @@
-Writed the good combobox (win forms). it extends features of the standard component:
+Our library contains components for the WinForms applications wroted C#. Now we included the combobox control only.
+
+the developed good combobox extends features of the standard component.
 - custom images for the drop down button
 - smart drop box
 - colored borders
