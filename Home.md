@@ -6,7 +6,7 @@ the developed good combobox extends features of the standard component.
 - colored borders
 - size does not depend on the font
 
-Dll with full functional: [download zip](https://github.com/oygan/good-components/wiki)
+Dll with full functional: [download zip](https://github.com/oygan/good-components/archive/master.zip)
 
 Who wishes to obtain src, write in a personal
 
