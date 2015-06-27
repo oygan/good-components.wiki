@@ -7,4 +7,4 @@ v1.1
 * fixed minor errors
 
 v1.0
-Added to github
+* Added to github
