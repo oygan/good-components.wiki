@@ -1,4 +1,10 @@
-Our library contains components for the WinForms applications wroted C#. Now we included the combobox control only.
+Our library contains components for the WinForms applications wroted C#. 
+
+Now we included: 
+* Combobox control.
+* Image as button wrapper
+* Label as button wrapper
+* Rtf help functions
 
 the developed [good combobox](https://github.com/oygan/good-components/wiki/Good-combobox) extends features of the standard component.
 - custom images for the drop down button
